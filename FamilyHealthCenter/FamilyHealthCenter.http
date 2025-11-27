@@ -1,0 +1,6 @@
+@FamilyHealthCenter_HostAddress = http://localhost:5162
+
+GET {{FamilyHealthCenter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
